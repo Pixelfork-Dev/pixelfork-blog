@@ -19,6 +19,6 @@ export const seedAuthor = {
   slug: "pixelfork-team",
   name: "Pixelfork Team",
   jobTitle: "Editorial",
-  websiteUrl: "https://pixelfork.ai/about",
+  websiteUrl: "https://pixelfork.ai",
   bio: "The team behind Pixelfork, the platform for creating and sharing games.",
 };

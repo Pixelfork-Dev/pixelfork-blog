@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 // Keep in sync with src/config/site.ts: the base path comes from the public URL (https://pixelfork.ai/blog → /blog).
-const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://pixelfork.ai/blog");
+const siteUrl = new URL((process.env.NEXT_PUBLIC_SITE_URL ?? "https://pixelfork.ai/blog").replace("://www.", "://"));
 const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? siteUrl.pathname).replace(/\/$/, "");
 
 const securityHeaders = [

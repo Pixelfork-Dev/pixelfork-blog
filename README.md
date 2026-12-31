@@ -29,6 +29,7 @@ First run: open `/blog/admin/register` and create an account with an email liste
 | `npm run post:send -- <slug>` | Send an article package to the live blog as a draft through the Publishing API (token from the Keychain) |
 | `npm run post:send -- --cover <slug> <image> "<alt>"` | Replace a live post's cover through the Publishing API |
 | `npm run cover -- <slug> "<subject>"` | Generate a cover with Nano Banana 2 (Gemini API key from the Keychain) |
+| `npm run posts:correct` | Say what the corrections in `content/corrections/` would change in live posts; `-- --write` does it, `-- --write --undo` takes it back. The production build runs it by itself |
 | `npm run content:sync` | Import new article packages as **drafts** (runs on every Vercel build; never overwrites existing posts) |
 
 ## Admin & access

@@ -2,7 +2,8 @@
  * Central site configuration. Everything SEO- and brand-related reads from here,
  * so moving the blog to another domain (or a /blog sub-path) is a one-line change.
  */
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://pixelfork.ai/blog").replace(/\/$/, "");
+// www.pixelfork.ai only redirects to pixelfork.ai, so it is never the blog's address, whatever the setting says.
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://pixelfork.ai/blog").replace("://www.", "://").replace(/\/$/, "");
 
 export const siteConfig = {
   name: "Pixelfork Blog",
@@ -31,7 +32,7 @@ export const mainNav = [
 
 export const ctaLink = {
   label: "Create your own game",
-  href: "https://www.pixelfork.ai",
+  href: "https://pixelfork.ai",
 } as const;
 
 export const socialLinks = [
@@ -43,7 +44,7 @@ export const socialLinks = [
 ] as const;
 
 export const footerLinks = [
-  { label: "About", href: `${siteConfig.mainSiteUrl}/about` },
+  { label: "Pricing", href: `${siteConfig.mainSiteUrl}/pricing` },
   { label: "Privacy Policy", href: `${siteConfig.mainSiteUrl}/privacy` },
   { label: "T&C", href: `${siteConfig.mainSiteUrl}/terms` },
 ] as const;

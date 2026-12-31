@@ -5,7 +5,7 @@
  *   npm run post:send -- --cover <slug> <image> "<alt>"  replace the cover of an existing post
  *
  * The API token is read from the macOS Keychain (account "pixelfork-blog", service "PIXELFORK_BLOG_TOKEN")
- * and never printed. BLOG_URL overrides the target (default https://www.pixelfork.ai/blog); BLOG_API_TOKEN
+ * and never printed. BLOG_URL overrides the target (default https://pixelfork.ai/blog); BLOG_API_TOKEN
  * can supply a token for local testing only.
  */
 import { execFileSync } from "node:child_process";
@@ -14,7 +14,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { loadPackage, POSTS_DIR, renderPackage, type Media } from "./lib/package.mts";
 
-const BASE = (process.env.BLOG_URL ?? "https://www.pixelfork.ai/blog").replace(/\/$/, "");
+const BASE = (process.env.BLOG_URL ?? "https://pixelfork.ai/blog").replace(/\/$/, "");
 
 function token() {
   if (process.env.BLOG_API_TOKEN) return process.env.BLOG_API_TOKEN;
