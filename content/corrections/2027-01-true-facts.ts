@@ -270,7 +270,6 @@ export const corrections: Correction[] = [
     slug: "how-to-use-an-ai-3d-model-generator",
     fields: {
       excerpt: ["bring them directly into your game with Pixelfork.", "put them into a game you make with Pixelfork."],
-      seoDescription: ["bring them directly into your game with Pixelfork.", "put them into a game you make with Pixelfork."],
     },
     html: [
       [
@@ -467,5 +466,10 @@ export const corrections: Correction[] = [
     slug: "publish-your-game-on-itch-io",
     html: [['"https://www.pixelfork.ai/blog/authors/haruka-apps"', '"https://pixelfork.ai/blog/authors/haruka-apps"']],
     end: next(`read about the ${site("docs/android-studio-and-zip", "Project ZIP")} in the Docs, or find a title with the ${site("game-name-generator", "game name generator")}.`),
+  },
+  // a second place in the same post, found after the first round was live
+  {
+    slug: "how-to-report-bugs-in-pixelfork-a-fast-effective-guide",
+    html: [["Project URL: [e.g., https://www.pixelfork.ai/dashboard/...]", "Project URL: [e.g., https://pixelfork.ai/g/...]"]],
   },
 ];
