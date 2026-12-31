@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run db:setup && npm run content:sync && next build",
+    "build": "npm run db:setup && npm run content:sync && npm run posts:correct -- --deploy && next build",
     "start": "next start",
     "lint": "eslint",
     "db:local": "pglite-server --db=.data/pglite --port=54329 --max-connections=30",
@@ -16,6 +16,7 @@
     "cover": "tsx scripts/generate-cover.mts",
     "cover:graphic": "tsx scripts/graphic-cover.mts",
     "post:send": "tsx scripts/send-post.mts",
+    "posts:correct": "tsx --conditions=react-server scripts/correct-posts.mts",
     "content:sync": "tsx --conditions=react-server scripts/publish-post.mts --sync"
   },
   "dependencies": {

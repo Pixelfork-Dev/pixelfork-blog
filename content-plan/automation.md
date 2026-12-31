@@ -1,7 +1,7 @@
 # Article automation playbook
 
 The scheduled task "Pixelfork blog article" runs this playbook (Mon/Wed/Fri 15:00). One article per run, always as a **draft**.
-A human reviews and publishes in https://www.pixelfork.ai/blog/admin.
+A human reviews and publishes in https://pixelfork.ai/blog/admin.
 
 Project: `/Users/fkhasiyev/Documents/Pixelfork - Claude/Blog`
 
@@ -18,7 +18,7 @@ Project: `/Users/fkhasiyev/Documents/Pixelfork - Claude/Blog`
 ## Steps
 1. **Pick the topic.** Open `content-plan/progress.md`. Take the first row in the queue with status `todo`.
    Details (target keyword, volume, KD) are in `content-plan/topics.md`.
-2. **Check it isn't live.** `curl -s https://www.pixelfork.ai/blog/sitemap.xml` and make sure the slug isn't there.
+2. **Check it isn't live.** `curl -s https://pixelfork.ai/blog/sitemap.xml` and make sure the slug isn't there.
 3. **Keyword research (OpenSEO, US/en).** `get_keyword_metrics` for the target keyword plus 5–10 close variants; pick
    secondary keywords and FAQ questions from `research_keywords` (limit ~20 results).
 4. **Internal links.** From the sitemap, choose 3–6 relevant live posts to link (`/posts/<slug>`). Also link planned
